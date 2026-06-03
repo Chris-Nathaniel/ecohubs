@@ -1,0 +1,6 @@
+{
+  "name": "EcoHubs",
+  "description": "Aplikasi pengelolaan sampah ramah lingkungan dengan penjemputan cerdas dan keanggotaan EcoHubs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Colors based on EcoHubs Design System Spec */
+  --color-primary: #108548;
+  --color-primary-dark: #006a37;
+  --color-secondary: #0051d5;
+  --color-secondary-alt: #2563eb;
+  --color-tertiary: #9c3948;
+  --color-bg-eco: #f6fbf2;
+  --color-surface-dim: #d6dcd3;
+  --color-surface-low: #f0f5ed;
+  --color-surface-container: #eaefe7;
+  --color-surface-highest: #dfe4dc;
+  --color-ink-dark: #0f172a;
+  --color-on-surface-variant: #3e4a40;
+  --color-eco-light: #ebf5ee;
+  --color-warning-amber: #fec827;
+  --color-danger-red: #ef4444;
+
+  /* Spacing and Radius */
+  --radius-xs: 0.25rem;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+}
+
+/* Base modifications if needed */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-eco);
+  color: var(--color-ink-dark);
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar layout */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-surface-highest);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-surface-dim);
+}
